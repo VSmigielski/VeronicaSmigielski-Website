@@ -124,4 +124,4 @@ export const experience: { role: string; org: string; when?: string; note: strin
   { role: 'Web Developer Intern', org: 'Kids Galaxy', note: 'Company website in React' },
 ]
 
-export const education = 'B.S. in Management Information Systems, Columbia College (2020) · mThree Java full-stack bootcamp and SheCodes (2021)'
+export const education = 'B.S. in Management Information Systems and B.S. in Cybersecurity, Columbia College · mThree Java full-stack bootcamp and SheCodes (2021)'
