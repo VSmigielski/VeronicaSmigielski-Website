@@ -160,8 +160,8 @@ function About() {
       <h2>About me</h2>
       <div>
         <p>
-          I'm a full-stack developer based in Ghent, Belgium, with degrees in Management Information Systems and Cybersecurity. By day I'm an
-          Advanced Consultant at Akkodis, administering Veeva Vault and Planisware for enterprise clients. I also lead
+          I'm a full-stack developer based in Gent, Belgium (EU citizen with EU work authorization), with degrees in Management Information Systems and Cybersecurity. By day I'm an
+          Advanced Consultant at Akkodis, working as a Veeva Vault administrator for enterprise clients. I also lead
           platform engineering for Budget Quest and founded Winter in Bloom Studio, which I designed and built myself.
         </p>
         <p>

@@ -118,7 +118,7 @@ export const contact = {
 }
 
 export const experience: { role: string; org: string; when?: string; note: string }[] = [
-  { role: 'Advanced Consultant', org: 'Akkodis', when: '2021 – present', note: 'Veeva Vault business and system administration, and Planisware administration, for enterprise clients' },
+  { role: 'Advanced Consultant', org: 'Akkodis', when: '2021 – present', note: 'Business Administrator in Veeva Vault (2024–2026); System Administrator in Veeva Vault and Planisware administrator (2021–2024)' },
   { role: 'Associate Platform Engineer & Operations', org: 'Budget Quest', when: 'Feb 2026 – present', note: 'Platform and Unity game development, roadmap, releases and classroom rollouts' },
   { role: 'Founder & CEO', org: 'Winter in Bloom Studio', when: '2026 – present', note: 'Product, design and full-stack development of a creator marketplace' },
   { role: 'Web Developer', org: 'Club Crochet', when: '2022', note: 'Custom PHP and HTML pages integrated with WordPress' },
