@@ -118,8 +118,8 @@ export const contact = {
 
 export const experience: { role: string; org: string; when?: string; note: string }[] = [
   { role: 'Advanced Consultant', org: 'Akkodis', when: '2021 – present', note: 'System administration in Veeva Vault and Planisware for enterprise clients' },
-  { role: 'Associate Platform Engineer & Operations', org: 'Budget Quest', note: 'Platform and Unity game development, roadmap, releases and classroom rollouts' },
-  { role: 'Founder & CEO', org: 'Winter in Bloom Studio', note: 'Product, design and full-stack development of a creator marketplace' },
+  { role: 'Associate Platform Engineer & Operations', org: 'Budget Quest', when: '2026 – present', note: 'Platform and Unity game development, roadmap, releases and classroom rollouts' },
+  { role: 'Founder & CEO', org: 'Winter in Bloom Studio', when: '2026 – present', note: 'Product, design and full-stack development of a creator marketplace' },
   { role: 'Web Developer', org: 'Club Crochet', note: 'Custom PHP and HTML pages integrated with WordPress' },
   { role: 'Web Developer Intern', org: 'Kids Galaxy', note: 'Company website in React' },
 ]
