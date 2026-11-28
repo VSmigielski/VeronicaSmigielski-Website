@@ -87,12 +87,12 @@ export const projects: Project[] = [
     kicker: 'Client website',
     title: 'Czech K-9',
     summary:
-      'A website for a working-dog breeder and trainer, built for a real client: clear service pages, photo-led layout and an easy way for buyers to get in touch.',
-    points: ['Gathered requirements with the client and iterated on feedback', 'Responsive layout built to be easy to update'],
-    stack: ['HTML', 'CSS', 'JavaScript'],
+      'Websites for a working-dog breeder and trainer, built for a real client. I made two versions: a hand-coded site with service pages, a photo-led layout and an easy way for buyers to get in touch, and a version on the client’s own Wix account that he could keep updating himself.',
+    points: ['Gathered requirements with the client and iterated on feedback', 'Delivered both a custom-coded build and a no-code Wix build the client could maintain'],
+    stack: ['HTML', 'CSS', 'JavaScript', 'Wix'],
     image: '/img/czech-k-9-1.webp',
     imageAlt: 'Czech K-9 website home page',
-    links: [{ label: 'View the site', href: 'https://goofy-austin-ce00f1.netlify.app/' }],
+    links: [{ label: 'View the hand-coded site', href: 'https://goofy-austin-ce00f1.netlify.app/' }],
   },
 ]
 
