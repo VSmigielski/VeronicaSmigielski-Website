@@ -9,3 +9,29 @@
   for = "/img/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# Old 2021 pages -> sections of the new one-page site
+[[redirects]]
+  from = "/Index.html"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/Work.html"
+  to = "/#work"
+  status = 301
+[[redirects]]
+  from = "/work.html"
+  to = "/#work"
+  status = 301
+[[redirects]]
+  from = "/about.html"
+  to = "/#about"
+  status = 301
+[[redirects]]
+  from = "/contact.html"
+  to = "/#contact"
+  status = 301
