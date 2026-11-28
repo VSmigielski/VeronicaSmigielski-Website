@@ -53,12 +53,12 @@ export const projects: Project[] = [
     summary:
       'A fantasy adventure that teaches kids in grades 2–12 real money skills. Students earn gold through jobs, plan for bills, save toward rewards and face consequences like the Debt Dragon, a boss that grows with every missed payment. Parents and teachers set the jobs and rewards and follow progress from their own dashboards.',
     points: [
-      'I lead development, architecture, testing and deployment of the web platform and its Unity games',
+      'I lead development, architecture, testing and deployment of the platform and its games (first built in Unity, now part of the React web platform)',
       'Clever single sign-on and class rostering for schools, plus separate experiences for parents and sponsors',
       'Large Vitest and React Testing Library suite and pgTAP database tests, including real concurrency tests, in GitHub Actions',
       'Accessible by design (reduced-motion modes, Radix UI) and internationalised with react-i18next for several languages and currencies',
     ],
-    stack: ['React', 'TypeScript', 'Supabase', 'Unity', 'Vitest', 'pgTAP', 'i18n'],
+    stack: ['React', 'TypeScript', 'Supabase', 'Vitest', 'pgTAP', 'i18n'],
     image: '/img/budget-quest-site.webp',
     imageAlt: 'Budget Quest home page for parents, with the parent dashboard',
     links: [
@@ -122,7 +122,7 @@ export const contact = {
 
 export const experience: { role: string; org: string; when?: string; note: string }[] = [
   { role: 'Advanced Consultant', org: 'Akkodis', when: '2021 – present', note: 'Business Administrator in Veeva Vault (2024–2026); System Administrator in Veeva Vault and Planisware administrator (2021–2024)' },
-  { role: 'Associate Platform Engineer & Operations', org: 'Budget Quest', when: 'Feb 2026 – present', note: 'Platform and Unity game development, roadmap, releases and classroom rollouts' },
+  { role: 'Associate Platform Engineer & Operations', org: 'Budget Quest', when: 'Feb 2026 – present', note: 'Platform and game development, roadmap, releases and classroom rollouts' },
   { role: 'Founder & CEO', org: 'Winter in Bloom Studio', when: '2026 – present', note: 'Product, design and full-stack development of a creator marketplace' },
   { role: 'Web Developer', org: 'Club Crochet', when: '2022', note: 'Custom PHP and HTML pages integrated with WordPress' },
   { role: 'Web Developer Intern', org: 'Kids Galaxy', when: '2021', note: 'Company website in React' },

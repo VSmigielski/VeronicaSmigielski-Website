@@ -183,7 +183,7 @@ function About() {
         </ol>
         <p className="edu">{education}</p>
         <ul className="chips">
-          {['React', 'TypeScript', 'Next.js', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Vitest', 'pgTAP', 'GitHub Actions', 'Unity', 'Claude API', 'Veeva Vault'].map((s) => (
+          {['React', 'TypeScript', 'Next.js', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Vitest', 'pgTAP', 'GitHub Actions', 'Claude API', 'Veeva Vault'].map((s) => (
             <li key={s}>{s}</li>
           ))}
         </ul>
