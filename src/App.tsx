@@ -161,7 +161,7 @@ function About() {
       <div>
         <p>
           I'm a full-stack developer based in Gent, Belgium (EU citizen with EU work authorization), with degrees in Management Information Systems and Cybersecurity. By day I'm an
-          Advanced Consultant at Akkodis, working as a Veeva Vault administrator for enterprise clients. I also lead
+          Advanced Consultant at Akkodis, working as a Veeva Vault Business Administrator for enterprise clients. I also lead
           platform engineering for Budget Quest and founded Winter in Bloom Studio, which I designed and built myself.
         </p>
         <p>
