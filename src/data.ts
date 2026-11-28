@@ -54,10 +54,11 @@ export const projects: Project[] = [
       'A fantasy adventure that teaches kids in grades 2–12 real money skills. Students earn gold through jobs, plan for bills, save toward rewards and face consequences like the Debt Dragon, a boss that grows with every missed payment. Parents and teachers set the jobs and rewards and follow progress from their own dashboards.',
     points: [
       'I lead development, architecture, testing and deployment of the web platform and its Unity games',
-      'Separate experiences for kids, parents, classrooms and financial-institution sponsors',
-      'Story-driven levels, from the Crystal Vault budgeting game to the Debt Temple boss fight',
+      'Clever single sign-on and class rostering for schools, plus separate experiences for parents and sponsors',
+      'Large Vitest and React Testing Library suite and pgTAP database tests, including real concurrency tests, in GitHub Actions',
+      'Accessible by design (reduced-motion modes, Radix UI) and internationalised with react-i18next for several languages and currencies',
     ],
-    stack: ['React', 'TypeScript', 'Supabase', 'Unity', 'Game design'],
+    stack: ['React', 'TypeScript', 'Supabase', 'Unity', 'Vitest', 'pgTAP', 'i18n'],
     image: '/img/budget-quest-site.webp',
     imageAlt: 'Budget Quest home page for parents, with the parent dashboard',
     links: [
@@ -117,11 +118,11 @@ export const contact = {
 }
 
 export const experience: { role: string; org: string; when?: string; note: string }[] = [
-  { role: 'Advanced Consultant', org: 'Akkodis', when: '2021 – present', note: 'System administration in Veeva Vault and Planisware for enterprise clients' },
-  { role: 'Associate Platform Engineer & Operations', org: 'Budget Quest', when: '2026 – present', note: 'Platform and Unity game development, roadmap, releases and classroom rollouts' },
+  { role: 'Advanced Consultant', org: 'Akkodis', when: '2021 – present', note: 'Veeva Vault business and system administration, and Planisware administration, for enterprise clients' },
+  { role: 'Associate Platform Engineer & Operations', org: 'Budget Quest', when: 'Feb 2026 – present', note: 'Platform and Unity game development, roadmap, releases and classroom rollouts' },
   { role: 'Founder & CEO', org: 'Winter in Bloom Studio', when: '2026 – present', note: 'Product, design and full-stack development of a creator marketplace' },
-  { role: 'Web Developer', org: 'Club Crochet', note: 'Custom PHP and HTML pages integrated with WordPress' },
-  { role: 'Web Developer Intern', org: 'Kids Galaxy', note: 'Company website in React' },
+  { role: 'Web Developer', org: 'Club Crochet', when: '2022', note: 'Custom PHP and HTML pages integrated with WordPress' },
+  { role: 'Web Developer Intern', org: 'Kids Galaxy', when: '2021', note: 'Company website in React' },
 ]
 
-export const education = 'B.S. in Management Information Systems and B.S. in Cybersecurity, Columbia College · mThree Java full-stack bootcamp and SheCodes (2021)'
+export const education = 'B.S. in Cybersecurity (2022) and B.S. in Management Information Systems (2020), Columbia College · mThree Java bootcamp and SheCodes (2020–2021)'

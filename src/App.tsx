@@ -38,8 +38,8 @@ function Hero() {
         <h1>Veronica Smigielski</h1>
         <p className="role">Full-stack developer</p>
         <p className="lede">
-          I build React, TypeScript and Supabase products end to end, from the database rules that keep data honest to
-          the interface people actually enjoy using.
+          Product-minded developer who builds and runs complete web apps in React, TypeScript and Supabase, from the
+          data model to the production deploy, and keeps owning them after launch.
         </p>
         <div className="actions">
           <a className="btn btn-solid" href="#work">
@@ -160,7 +160,7 @@ function About() {
       <h2>About me</h2>
       <div>
         <p>
-          I'm a full-stack developer based in Belgium with degrees in Management Information Systems and Cybersecurity. By day I'm an
+          I'm a full-stack developer based in Ghent, Belgium, with degrees in Management Information Systems and Cybersecurity. By day I'm an
           Advanced Consultant at Akkodis, administering Veeva Vault and Planisware for enterprise clients. I also lead
           platform engineering for Budget Quest and founded Winter in Bloom Studio, which I designed and built myself.
         </p>
@@ -183,7 +183,7 @@ function About() {
         </ol>
         <p className="edu">{education}</p>
         <ul className="chips">
-          {['React', 'TypeScript', 'Next.js', 'Supabase', 'PostgreSQL', 'Unity', 'Java', 'PHP', 'Playwright', 'Claude API', 'Veeva Vault'].map((s) => (
+          {['React', 'TypeScript', 'Next.js', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Vitest', 'pgTAP', 'GitHub Actions', 'Unity', 'Claude API', 'Veeva Vault'].map((s) => (
             <li key={s}>{s}</li>
           ))}
         </ul>
