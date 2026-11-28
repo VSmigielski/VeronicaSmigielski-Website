@@ -87,9 +87,9 @@ export const projects: Project[] = [
     kicker: 'Client website',
     title: 'Czech K-9',
     summary:
-      'Websites for a working-dog breeder and trainer in Arizona, built for a real client. I worked on his live business site, which he can keep updating himself, and built a hand-coded version with service pages, a photo-led layout and an easy way for buyers to get in touch.',
-    points: ['Gathered requirements with the client and iterated on feedback', 'Delivered both a custom-coded build and a site-builder version the client could maintain'],
-    stack: ['HTML', 'CSS', 'JavaScript', 'Site builders'],
+      'Websites for a working-dog breeder and trainer in Arizona, built for a real client. I worked on his live business site, first on Wix and today on WordPress, so he can keep it updated himself, and built a hand-coded version with service pages, a photo-led layout and an easy way for buyers to get in touch.',
+    points: ['Gathered requirements with the client and iterated on feedback', 'Delivered both a custom-coded build and a maintainable Wix, then WordPress, site'],
+    stack: ['HTML', 'CSS', 'JavaScript', 'WordPress', 'Wix'],
     image: '/img/czech-k-9-1.webp',
     imageAlt: 'Czech K-9 website home page',
     links: [
