@@ -48,7 +48,7 @@ export const featured = {
 export const projects: Project[] = [
   {
     id: 'moonlit-hours',
-    kicker: 'Founder & Product Lead · launching 2026',
+    kicker: 'Founder & Product Lead · early access, full launch 2027',
     title: 'Moonlit Hours',
     summary:
       'An all-in-one assistant web app for solo business owners and busy people: projects, a shared inbox, a social content calendar, a video studio, sales and budgeting, and a voice assistant. Your private life comes first, so business work is only planned into the time you are actually free.',
