@@ -162,7 +162,7 @@ function About() {
         <p>
           I'm a full-stack developer based in Gent, Belgium (EU citizen with EU work authorization), with degrees in Management Information Systems and Cybersecurity. By day I'm an
           Advanced Consultant at Akkodis, working as a Veeva Vault Business Administrator for enterprise clients. I also lead
-          platform engineering for Budget Quest and founded Winter in Bloom Studio, which I designed and built myself.
+          platform engineering for Budget Quest and founded Winter in Bloom Studio and Moonlit Hours.
         </p>
         <p>
           I like owning the whole slice, from database schema and security rules to deployment and the details of the

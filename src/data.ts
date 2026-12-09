@@ -47,6 +47,23 @@ export const featured = {
 
 export const projects: Project[] = [
   {
+    id: 'moonlit-hours',
+    kicker: 'Founder & Product Lead · launching 2026',
+    title: 'Moonlit Hours',
+    summary:
+      'An all-in-one assistant web app for solo business owners and busy people: projects, a shared inbox, a social content calendar, a video studio, sales and budgeting, and a voice assistant. Your private life comes first, so business work is only planned into the time you are actually free.',
+    points: [
+      'Led product decisions end to end: four plans plus AI top-ups through Stripe, a 14-day trial, personal and business spaces, light and dark themes',
+      'Integrations with Gmail, Outlook, Etsy, Shopify, Stripe, PayPal, Gumroad, Ko-fi, Meta, Pinterest and TikTok, including the platform reviews and verification work',
+      'Built-in safeguards: nothing is sent or published without the owner’s yes, each send is claimed once so retries can’t double-send, and AI spending is budgeted and capped per business',
+      'Directed and shipped with AI-assisted development (Claude); every change passes a 519-step scenario check, 91 unit tests and about 100 browser tests. Dogfooded on my own shop, JennuCrafts',
+    ],
+    stack: ['React', 'TypeScript', 'Fastify', 'Supabase', 'Cloudflare Workers', 'Claude API', 'FFmpeg'],
+    image: '/img/moonlit-hours.webp',
+    imageAlt: 'Moonlit Hours Today screen with time boxes, a voice prompt and items ready for review',
+    links: [{ label: 'Visit moonlithours.com', href: 'https://moonlithours.com/' }],
+  },
+  {
     id: 'budget-quest',
     kicker: 'Associate Platform Engineer & Operations · live product',
     title: 'Budget Quest',
@@ -122,6 +139,7 @@ export const contact = {
 
 export const experience: { role: string; org: string; when?: string; note: string }[] = [
   { role: 'Advanced Consultant', org: 'Akkodis', when: '2021 – present', note: 'Business Administrator in Veeva Vault (2024–2026); System Administrator in Veeva Vault and Planisware administrator (2021–2024)' },
+  { role: 'Founder & Product Lead', org: 'Moonlit Hours (DevVe)', when: '2026 – present', note: 'Subscription assistant app for solo business owners: product, pricing, integrations and AI-assisted delivery' },
   { role: 'Associate Platform Engineer & Operations', org: 'Budget Quest', when: 'Feb 2026 – present', note: 'Platform and game development (Unity, then React), roadmap, releases and classroom rollouts' },
   { role: 'Founder & CEO', org: 'Winter in Bloom Studio', when: '2026 – present', note: 'Product, design and full-stack development of a creator marketplace' },
   { role: 'Web Developer', org: 'Club Crochet', when: '2022', note: 'Custom PHP and HTML pages integrated with WordPress' },
